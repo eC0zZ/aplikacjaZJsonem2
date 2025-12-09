@@ -1,0 +1,19 @@
+{
+    "aplikacje": [
+        {
+            "nazwa": "instagram",
+            "zdjecie": "https://img.freepik.com/premium-vector/instagram-logo_976174-11.jpg?semt=ais_hybrid&w=740&q=80",
+            "opis": "aplikacja mediów społecznościowych"
+        },
+        {
+            "nazwa": "messenger",
+            "zdjecie": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Facebook_Messenger_logo_2020.svg/1200px-Facebook_Messenger_logo_2020.svg.png",
+            "opis": "aplikacja komunikacyjna"
+        },
+        {
+            "nazwa": "whatsapp",
+            "zdjecie": "https://png.pngtree.com/element_our/sm/20180626/sm_5b321c99945a2.png",
+            "opis": "aplikacja komunikacyjna"
+        }
+    ]
+}
